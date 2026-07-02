@@ -1,36 +1,105 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+#  KKP Vegetables
 
-## Getting Started
+KKP Vegetables is a modern business website developed for a fresh vegetables supplier. The platform showcases products, company information, and contact details in a clean and user-friendly interface.
 
-First, run the development server:
+## 🌐 Live Demo
+
+https://kkp-vegetables.vercel.app/
+
+## ✨ Features
+
+* Modern and responsive design
+* Product showcase section
+* Company information
+* Mobile-friendly interface
+* Fast loading performance
+* Contact and inquiry section
+* Professional business presentation
+
+## 🛠️ Tech Stack
+
+* Next.js
+* React.js
+* TypeScript
+* Tailwind CSS
+* Vercel
+
+## 📱 Responsive Design
+
+The website is optimized for:
+
+* Desktop
+* Tablet
+* Mobile Devices
+
+## 🚀 Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/your-username/kkp-vegetables.git
+```
+
+Navigate to the project directory:
+
+```bash
+cd kkp-vegetables
+```
+
+Install dependencies:
+
+```bash
+npm install
+```
+
+Run the development server:
 
 ```bash
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open:
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+http://localhost:3000
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 📸 Screenshots
 
-## Learn More
+Add screenshots of:
 
-To learn more about Next.js, take a look at the following resources:
+* Home Page
+* Products Section
+* About Us Section
+* Contact Section
+* Mobile View
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 🎯 Project Goals
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+* Create a professional online presence
+* Showcase fresh vegetable products
+* Improve customer engagement
+* Provide easy contact options
+* Strengthen brand visibility
 
-## Deploy on Vercel
+## 👩‍💻 Developer
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+**Payal Patel**
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Frontend Developer specializing in modern web applications.
+
+### Portfolio
+
+https://payal-sportfolio.vercel.app/
+
+### GitHub
+
+https://github.com/patepayal289
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+⭐ If you like this project, consider giving it a star on GitHub.
